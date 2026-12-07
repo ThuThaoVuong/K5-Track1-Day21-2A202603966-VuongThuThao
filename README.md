@@ -89,10 +89,10 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 - Họ và tên: Vương Thu Thảo
 - Mã học viên: 2A202603966
 - Bài đã chọn: A
-- Công cụ và model dùng cho Chat App v1 và v2: <!-- Điền -->
+- Công cụ và model dùng cho Chat App v1 và v2: ChatGPT
 
 ## Ba dòng trả lời sếp
 
-- Kết quả v1: <!-- Điền sau khi chạy -->
-- Kết quả v2: <!-- Điền sau khi chạy -->
-- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: <!-- Điền -->
+- Kết quả v1: Đạt 19/24 trường hợp (79,17%). Tuy nhiên, AI còn có nguy cơ chấp nhận giờ khởi hành chưa được xác minh.
+- Kết quả v2: Không tự xác nhận giờ khởi hành khi thiếu dữ liệu lịch trình, hạn chế việc AI bịa thông tin. Tuy nhiên, việc để trống giờ khách đã cung cấp làm giảm độ đầy đủ của kết quả trích xuất.
+- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: Giữ hướng tiếp cận an toàn của v2 và cải tiến bằng cách tách requested_time (giờ khách yêu cầu) và verified_time (giờ đã xác minh), tránh mất thông tin nhưng vẫn đảm bảo tính trung thực.

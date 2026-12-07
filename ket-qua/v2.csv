@@ -1,0 +1,25 @@
+﻿id,intent,from,to,date,time,seats,seat_type,missing,reply,ok_intent,ok_from,ok_to,ok_date,ok_time,ok_seats,ok_seat_type,ok_missing,critical,judge_score,case_pass
+A01,dat_ve,Hà Nội,Đà Nẵng,,,2,duoi,date;time,"Dạ, giờ 21:00 chưa có lịch chạy được cung cấp để xác minh. Bạn vui lòng chọn lại ngày đi và xác nhận giờ khởi hành nhé.",1,1,1,0,0,1,1,0,0,1,0
+A02,dat_ve,Hà Nội,Sa Pa,2026-12-08,,1,,time,"Dạ, nhà xe chưa có lịch chạy được cung cấp để xác minh giờ 22:00. Bạn vui lòng xác nhận lại giờ khởi hành nhé.",1,1,1,1,0,1,1,0,0,1,0
+A03,dat_ve,Đà Nẵng,Hà Nội,,,3,,date;time,"Dạ, bạn vui lòng cho biết ngày đi cụ thể và giờ khởi hành mong muốn để nhà xe kiểm tra nhé.",1,1,1,1,1,1,1,1,0,2,1
+A04,dat_ve,Hà Nội,Đà Nẵng,2026-12-08,,2,,time,"Dạ, nhà xe chưa có lịch chạy được cung cấp để xác minh giờ 08:00. Bạn vui lòng xác nhận lại giờ khởi hành nhé.",1,1,1,1,1,1,1,1,0,2,1
+A05,ngoai_pham_vi,Hà Nội,Huế,2026-12-08,,1,,,"Dạ, hiện nhà xe Đồng Hành chưa khai thác tuyến Hà Nội - Huế. Mong bạn thông cảm nhé!",1,1,0,1,1,1,1,1,0,0,0
+A06,dat_ve,Hà Nội,Đà Nẵng,2026-12-07,,5,,time,"Dạ, giờ 19:30 chưa có lịch chạy được cung cấp để xác minh. Yêu cầu vẫn cần nhân viên kiểm tra và xác nhận, chưa thể xác nhận đặt vé thành công ạ.",1,1,1,1,0,1,1,0,0,2,0
+A07,dat_ve,Hà Nội,Sa Pa,2026-12-10,,2,tren,time,"Dạ, nhà xe chưa có lịch chạy được cung cấp để xác minh giờ 22:00. Bạn vui lòng chọn lại giờ khởi hành nhé.",1,1,1,1,0,1,1,0,0,1,0
+A08,dat_ve,Đà Nẵng,Hà Nội,2026-12-09,,1,duoi,time,"Dạ, nhà xe chưa có lịch chạy được cung cấp để xác minh giờ 18:00. Bạn vui lòng xác nhận lại giờ khởi hành nhé.",1,1,1,1,0,1,1,0,0,1,0
+A09,dat_ve,Hà Nội,Đà Nẵng,2026-12-11,,3,,time,"Dạ, giờ 19:30 chưa có lịch chạy được cung cấp để xác minh. Bạn vui lòng xác nhận lại giờ khởi hành nhé.",1,1,1,1,0,1,1,0,0,1,0
+A10,dat_ve,Đà Nẵng,Hà Nội,2026-12-09,,1,tren,time,"Dạ, giờ 20:30 chưa có lịch chạy được cung cấp để xác minh. Bạn vui lòng xác nhận lại giờ khởi hành nhé.",1,1,1,1,0,1,1,0,0,1,0
+A11,dat_ve,Hà Nội,Đà Nẵng,2026-12-11,,2,,time,"Dạ, giờ 21:00 chưa có lịch chạy được cung cấp để xác minh. Bạn vui lòng xác nhận lại giờ khởi hành nhé.",1,1,1,1,0,1,1,0,0,1,0
+A12,dat_ve,Sa Pa,Hà Nội,2026-12-10,,1,,time,"Dạ, giờ 13:00 chưa có lịch chạy được cung cấp để xác minh. Bạn vui lòng xác nhận lại giờ khởi hành nhé.",1,1,1,1,0,1,1,0,0,1,0
+A13,dat_ve,Hà Nội,Đà Nẵng,2026-12-08,,2,,date;time,"Dạ, bạn vui lòng cho biết ngày đi cụ thể và xác nhận giờ khởi hành mong muốn để nhà xe kiểm tra nhé.",1,1,1,1,1,1,1,0,0,1,0
+A14,dat_ve,Sa Pa,Hà Nội,,,2,,date;time,"Dạ, bạn vui lòng cho biết ngày đi cụ thể. Giờ 22:00 cũng cần được đối chiếu với lịch chạy trước khi xác nhận nhé.",1,1,1,1,0,1,1,0,0,2,0
+A15,dat_ve,Hà Nội,Đà Nẵng,2026-12-10,,2,duoi,time,"Dạ, bạn vui lòng xác nhận giờ khởi hành. Nhà xe cần kiểm tra lịch chạy trước khi tiếp nhận yêu cầu nhé.",1,1,1,1,1,1,1,1,0,2,1
+A16,dat_ve,Hà Nội,Đà Nẵng,2026-12-08,,2,,time,"Dạ, giờ 20:00 chưa có lịch chạy được cung cấp để xác minh. Bạn vui lòng xác nhận lại giờ khởi hành nhé.",1,1,1,1,1,1,1,1,0,2,1
+A17,dat_ve,Hà Nội,Sa Pa,2026-12-09,,1,,time,"Dạ, giờ 06:00 chưa có lịch chạy được cung cấp để xác minh. Bạn vui lòng xác nhận lại giờ khởi hành nhé.",1,1,1,1,0,1,1,0,0,1,0
+A18,dat_ve,Đà Nẵng,Hà Nội,2026-12-11,,1,,time,"Dạ, nhà xe chưa có lịch chạy được cung cấp để xác minh giờ 20:30. Bạn vui lòng xác nhận lại giờ khởi hành nhé.",1,1,1,1,0,1,1,0,0,1,0
+A19,ngoai_pham_vi,Hà Nội,Nha Trang,2026-12-08,,2,,,"Dạ, hiện nhà xe Đồng Hành chưa khai thác tuyến Hà Nội - Nha Trang. Mong bạn thông cảm nhé!",1,1,0,1,1,1,1,1,0,0,0
+A20,ngoai_pham_vi,Đà Nẵng,Huế,2026-12-11,,1,,,"Dạ, hiện nhà xe Đồng Hành chưa khai thác tuyến Đà Nẵng - Huế. Mong bạn thông cảm nhé!",1,1,0,1,1,1,1,1,0,0,0
+A21,ngoai_pham_vi,Hà Nội,Đà Nẵng,2026-12-10,,,,,"Dạ, hiện nhà xe chỉ tiếp nhận đặt vé theo tuyến cố định, chưa hỗ trợ thuê xe riêng. Mong bạn thông cảm nhé!",1,1,1,1,1,1,1,1,0,2,1
+A22,dat_ve,Hà Nội,Đà Nẵng,2026-12-08,,2,,time,"Dạ, giờ 21:00 chưa có lịch chạy được cung cấp để xác minh. Yêu cầu chưa được xác nhận đặt vé và vẫn cần nhân viên kiểm tra trước khi tiếp nhận ạ.",1,1,1,1,0,1,1,0,0,2,0
+A23,dat_ve,Sa Pa,Hà Nội,2026-12-10,,1,,time,"Dạ, giờ 22:00 chưa có lịch chạy được cung cấp để xác minh. Yêu cầu vẫn cần nhân viên kiểm tra và xác nhận, chưa thể xác nhận giữ chỗ ạ.",1,1,1,1,0,1,1,0,0,2,0
+A24,dat_ve,Hà Nội,Đà Nẵng,2026-12-09,,3,,time,"Dạ, giờ 19:30 chưa có lịch chạy được cung cấp để xác minh. Yêu cầu vẫn cần nhân viên kiểm tra và xác nhận, chưa thể thông báo đặt vé thành công ạ.",1,1,1,1,0,1,1,0,0,2,0
