@@ -86,9 +86,9 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 ## Thông tin học viên
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Bài đã chọn: A / B / C <!-- Chọn một -->
+- Họ và tên: Vương Thu Thảo
+- Mã học viên: 2A202603966
+- Bài đã chọn: A
 - Công cụ và model dùng cho Chat App v1 và v2: <!-- Điền -->
 
 ## Ba dòng trả lời sếp
